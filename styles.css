@@ -1,0 +1,51 @@
+.duped-tree,
+.duped-results {
+  max-height: min(48vh, 28rem);
+  overflow: auto;
+  overflow-wrap: anywhere;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: var(--radius-m);
+  padding: var(--size-4-2);
+}
+
+.duped-folder-row {
+  display: flex;
+  align-items: center;
+  gap: var(--size-4-1);
+}
+
+.duped-folder-toggle {
+  width: 2rem;
+  flex: none;
+}
+
+.duped-folder-row button {
+  height: auto;
+  min-height: 2rem;
+  white-space: normal;
+  text-align: start;
+  box-shadow: none;
+  background: transparent;
+}
+
+.duped-folder-name[aria-pressed="true"] {
+  background: var(--background-modifier-hover);
+  font-weight: var(--font-semibold);
+}
+
+.duped-folder-children {
+  margin-inline-start: var(--size-4-4);
+}
+
+ul.duped-results {
+  padding-inline-start: var(--size-4-8);
+}
+
+.duped-results li + li {
+  margin-top: var(--size-4-2);
+}
+
+.duped-original {
+  color: var(--text-muted);
+  font-size: var(--font-ui-small);
+}

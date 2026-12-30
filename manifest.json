@@ -1,0 +1,9 @@
+{
+  "id": "duped",
+  "name": "Duped",
+  "version": "1.0.2",
+  "minAppVersion": "1.13.0",
+  "description": "Find numbered duplicate files, review the matches, and move them to Trash with an undo option.",
+  "author": "Chris Zappa",
+  "isDesktopOnly": false
+}
